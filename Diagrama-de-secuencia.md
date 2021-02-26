@@ -1,1 +1,1 @@
-.
+![](https://github.com/marianachca/LAB---BatallaNaval/blob/main/diagramasecuenciabatalla.jpg).
